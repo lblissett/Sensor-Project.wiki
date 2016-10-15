@@ -2,7 +2,7 @@ Welcome to the Sensor-Project wiki!
 
 **Docker**
 
-[Docker Essentials](https://github.com/lblissett/Sensor-Project/wiki/Docker)
+[Docker Essentials](https://github.com/lblissett/Sensor-Project/wiki/Docker-Essentials)
 
 Alle Container stoppen: `docker stop $(docker ps -a -q)`
 
