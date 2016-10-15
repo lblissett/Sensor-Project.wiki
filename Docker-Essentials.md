@@ -1,9 +1,11 @@
 # Docker Essentials
 
-[Manage data in containers](https://docs.docker.com/engine/tutorials/dockervolumes/)
+## Manage data in containers
 
-Mount a host directory as a data volume:
+https://docs.docker.com/engine/tutorials/dockervolumes/
 
-In addition to creating a volume using the -v flag you can also mount a directory from your Docker engine’s host into a container.
+> **Mount a host directory as a data volume:**
 
-`docker run -d -P --name web -v /src/webapp:/opt/webapp training/webapp python app.py`
+> In addition to creating a volume using the -v flag you can also mount a directory from your Docker engine’s host into a container.
+
+> `docker run -d -P --name web -v /src/webapp:/opt/webapp training/webapp python app.py`
