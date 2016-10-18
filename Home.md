@@ -1,5 +1,11 @@
 Welcome to the Sensor-Project wiki!
 
+**Shortcut mit Docker:**
+
+1. `git clone https://github.com/lblissett/Sensor-Project`
+2. `docker-compose up` in lokalen Gitordner ausführen
+3. php-seite läuft auf localhost / phpmyadmin auf localhost:8080 (passwort: root/mypass) 
+
 **Docker**
 
 [Docker Essentials](https://github.com/lblissett/Sensor-Project/wiki/Docker-Essentials)
